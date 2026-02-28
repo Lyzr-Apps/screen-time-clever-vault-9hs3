@@ -1,0 +1,39 @@
+{
+  "agent_name": "Watch Logger Agent",
+  "agent_id": "69a30c419584b911c2613459",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "status": "string",
+    "log_entry": {
+      "title": "string",
+      "type": "string",
+      "season": "string",
+      "episodes": "string",
+      "total_runtime_minutes": "number",
+      "total_runtime_formatted": "string",
+      "genre": "string",
+      "date_watched": "string",
+      "calendar_event_created": "boolean",
+      "calendar_event_title": "string"
+    },
+    "message": "string"
+  },
+  "example_response": {
+    "status": "success",
+    "log_entry": {
+      "title": "Breaking Bad",
+      "type": "TV Show",
+      "season": "Season 1",
+      "episodes": "E1-E3",
+      "total_runtime_minutes": 185,
+      "total_runtime_formatted": "3h 5m",
+      "genre": "Drama, Thriller",
+      "date_watched": "2025-02-28",
+      "calendar_event_created": true,
+      "calendar_event_title": "Breaking Bad - S1 E1-E3"
+    },
+    "message": "Watch session logged and calendar event created successfully."
+  }
+}

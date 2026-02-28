@@ -1,0 +1,40 @@
+{
+  "agent_name": "Watch Logger Agent",
+  "agent_id": "69a30c419584b911c2613459",
+  "description": "Receives show/movie details, selected episodes/seasons, and runtime from the UI. Calculates total watch time, structures the log entry, and creates a Google Calendar event with title, duration, and genre metadata.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "log_entry": {
+      "title": "string",
+      "type": "string",
+      "season": "string",
+      "episodes": "string",
+      "total_runtime_minutes": "number",
+      "total_runtime_formatted": "string",
+      "genre": "string",
+      "date_watched": "string",
+      "calendar_event_created": "boolean",
+      "calendar_event_title": "string"
+    },
+    "message": "string"
+  },
+  "example_response": {
+    "status": "success or error",
+    "log_entry": {
+      "title": "sample string",
+      "type": "TV Show or Movie",
+      "season": "sample string",
+      "episodes": "sample string",
+      "total_runtime_minutes": 0,
+      "total_runtime_formatted": "e.g. 3h 5m",
+      "genre": "sample string",
+      "date_watched": "sample string",
+      "calendar_event_created": false,
+      "calendar_event_title": "sample string"
+    },
+    "message": "sample string"
+  }
+}

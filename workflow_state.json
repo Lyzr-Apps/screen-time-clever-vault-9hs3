@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "watch_logger_agent": {
+      "agent_id": "69a30c419584b911c2613459",
+      "name": "Watch Logger Agent",
+      "status": "created",
+      "tools": ["GOOGLECALENDAR_LIST_CALENDARS", "GOOGLECALENDAR_CREATE_EVENT"]
+    },
+    "insights_analyst_agent": {
+      "agent_id": "69a30c419584b911c261345b",
+      "name": "Insights Analyst Agent",
+      "status": "created",
+      "tools": []
+    }
+  },
+  "workflow_created": true,
+  "total_agents": 2
+}

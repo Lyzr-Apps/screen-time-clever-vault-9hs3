@@ -1,0 +1,49 @@
+{
+  "agent_name": "Insights Analyst Agent",
+  "agent_id": "69a30c419584b911c261345b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "status": "string",
+    "insights": {
+      "total_hours_all_time": "number",
+      "this_month_hours": "number",
+      "last_month_hours": "number",
+      "month_over_month_delta": "number",
+      "most_watched_genre": "string",
+      "longest_binge_session": "string",
+      "daily_breakdown": [{"date": "string", "hours": "number"}],
+      "weekly_breakdown": [{"week": "string", "hours": "number"}],
+      "monthly_breakdown": [{"month": "string", "hours": "number"}],
+      "genre_distribution": [{"genre": "string", "percentage": "number", "hours": "number"}],
+      "binge_sessions": [{"show": "string", "episodes_count": "number", "total_duration": "string", "date": "string"}],
+      "completion_tracking": [{"show": "string", "total_episodes": "number", "watched_episodes": "number", "completion_percentage": "number", "estimated_remaining_hours": "number"}],
+      "yearly_comparison": [{"year": "string", "total_hours": "number", "total_entries": "number"}],
+      "current_streak_days": "number",
+      "heatmap_data": [{"date": "string", "intensity": "number"}]
+    },
+    "message": "string"
+  },
+  "example_response": {
+    "status": "success",
+    "insights": {
+      "total_hours_all_time": 142.5,
+      "this_month_hours": 38.2,
+      "last_month_hours": 31.0,
+      "month_over_month_delta": 23.2,
+      "most_watched_genre": "Drama",
+      "longest_binge_session": "Breaking Bad - 8 episodes (6h 40m)",
+      "daily_breakdown": [{"date": "2025-02-28", "hours": 2.5}],
+      "weekly_breakdown": [{"week": "Week 4 Feb 2025", "hours": 12.3}],
+      "monthly_breakdown": [{"month": "Feb 2025", "hours": 38.2}],
+      "genre_distribution": [{"genre": "Drama", "percentage": 45, "hours": 64.1}],
+      "binge_sessions": [{"show": "Breaking Bad", "episodes_count": 8, "total_duration": "6h 40m", "date": "2025-02-15"}],
+      "completion_tracking": [{"show": "Breaking Bad", "total_episodes": 62, "watched_episodes": 24, "completion_percentage": 38.7, "estimated_remaining_hours": 31.6}],
+      "yearly_comparison": [{"year": "2025", "total_hours": 142.5, "total_entries": 47}],
+      "current_streak_days": 5,
+      "heatmap_data": [{"date": "2025-02-28", "intensity": 3}]
+    },
+    "message": "Insights generated from 47 watch sessions across 3 months."
+  }
+}
